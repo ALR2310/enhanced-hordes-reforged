@@ -1,0 +1,9 @@
+{
+  "effect.enhancedhordes.thinking": "Thinking",
+  "gamerule.hordeStacking": "Horde Stacking",
+  "gamerule.hordeStacking.description": "Hordes crawl up one another",
+  "gamerule.hordeMultiplying": "Horde Multiplying",
+  "gamerule.hordeMultiplying.description": "Horde mobs will dig up more mobs",
+  "gamerule.ironGolemRegenPower": "Iron Golem Regeneration Level",
+  "gamerule.ironGolemRegenPower.description": "The level of regeneration effect that Iron Golems receive when there is no danger."
+}
